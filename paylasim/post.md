@@ -6,5 +6,6 @@ Sokratik rehber bölümü doğrudan doğru şıkkı söylemiyor; bunun yerine ha
 
 Projeyi Antigravity ile geliştirdim.
 
+Tanıtım videosu: https://youtube.com/shorts/Ng9P9yRl7IY
 Kaynak kod: https://github.com/SHdikici/muhendis-rehberi
 Canlı demo: https://muhendis-rehberi.vercel.app
