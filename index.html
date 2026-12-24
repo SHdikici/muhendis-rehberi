@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MühendisRehberi — İnteraktif Yazılım Mühendisliği Simülatörü</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">MR</span>
+        <div>
+          <strong>MühendisRehberi</strong>
+          <small>YZM301 • Ödev 6 (SE Primer)</small>
+        </div>
+      </div>
+      <button id="restartTopBtn" class="btn btn-secondary btn-sm">Yeniden başla</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Metrik Çubuğu -->
+    <section class="metrics-bar" aria-label="Proje metrikleri">
+      <div class="metric">
+        <span>Güvenlik / KVKK</span>
+        <strong id="mSecurity">60</strong>
+        <div class="track"><div id="barSecurity" class="fill" style="width:60%"></div></div>
+      </div>
+      <div class="metric">
+        <span>Kalite / Test</span>
+        <strong id="mQuality">55</strong>
+        <div class="track"><div id="barQuality" class="fill" style="width:55%"></div></div>
+      </div>
+      <div class="metric">
+        <span>Teslim Hızı</span>
+        <strong id="mSpeed">60</strong>
+        <div class="track"><div id="barSpeed" class="fill" style="width:60%"></div></div>
+      </div>
+      <div class="metric">
+        <span>Teknik Sağlık</span>
+        <strong id="mHealth">60</strong>
+        <div class="track"><div id="barHealth" class="fill" style="width:60%"></div></div>
+      </div>
+    </section>
+
+    <!-- Senaryo Kartı -->
+    <section id="stageCard" class="card stage-card"></section>
+
+    <!-- Sokratik Rehber (Non-spoiling Tutor) -->
+    <section class="card tutor-card">
+      <div class="tutor-head">
+        <div>
+          <strong>Sokratik Rehber</strong>
+          <small>Doğrudan cevabı söylemez; soru sorarak karar vermeni destekler.</small>
+        </div>
+        <button id="hintBtn" class="btn btn-ghost btn-sm">İpucu iste</button>
+      </div>
+      <div id="tutorBox" class="tutor-box">
+        Takıldığında "İpucu iste" düğmesine bas; hangi ödünleşimi düşünmen gerektiğini sorayım.
+      </div>
+    </section>
+
+    <!-- Karar Geçmişi -->
+    <section class="card">
+      <h2>Karar Günlüğü</h2>
+      <div id="logList" class="log-list">
+        <p class="muted">Henüz karar verilmedi.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      MühendisRehberi • Şener Hamza Dikici (YZM301 Ödev 6) • İlerleme tarayıcıda saklanır.
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
